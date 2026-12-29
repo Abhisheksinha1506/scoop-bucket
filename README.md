@@ -8,3 +8,5 @@ scoop install abhisheksinha1506/lightsout
 ```
 
 Manifests are updated automatically by each lightsout release.
+
+![scoop-bucket Architecture](docs/architecture.svg)
